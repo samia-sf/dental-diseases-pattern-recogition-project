@@ -1,0 +1,17 @@
+# Dental panoramic X-ray project (Pattern Recognition, UMBB). Versions are not pinned: the notebooks ran on Kaggle's default GPU image (December 2026).
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+matplotlib
+joblib
+requests
+xgboost
+torch
+torchvision
+transformers            # DINOv2 (notebooks 03, 06)
+ultralytics             # YOLO / RT-DETR (notebooks 01, 06, 07, 10, 11, 12)
+segmentation-models-pytorch   # U-Net family (notebooks 11, 12)
+gradio                  # demo (notebook 12, demo_app.py)
