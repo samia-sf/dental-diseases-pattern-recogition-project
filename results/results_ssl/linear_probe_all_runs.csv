@@ -1,0 +1,22 @@
+representation,fraction,seed,n_labels,C,macro_f1,acc
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.01,0,122,0.01,0.73314,0.81818
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.01,1,122,0.1,0.71203,0.81896
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.01,2,122,0.1,0.72016,0.81083
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.1,0,1103,0.1,0.78937,0.87698
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.1,1,1103,1.0,0.79505,0.88008
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.1,2,1103,1.0,0.7977,0.88214
+ImageNet ResNet18 + SimCLR fine-tuning (ours),1.0,0,11021,0.1,0.82425,0.90419
+ImageNet ResNet18 (frozen),0.01,0,122,0.1,0.46175,0.5323
+ImageNet ResNet18 (frozen),0.01,1,122,0.1,0.49571,0.59691
+ImageNet ResNet18 (frozen),0.01,2,122,0.1,0.49843,0.56879
+ImageNet ResNet18 (frozen),0.1,0,1103,0.1,0.63924,0.73333
+ImageNet ResNet18 (frozen),0.1,1,1103,0.1,0.63314,0.74545
+ImageNet ResNet18 (frozen),0.1,2,1103,0.1,0.65539,0.74855
+ImageNet ResNet18 (frozen),1.0,0,11021,0.01,0.70053,0.80335
+handcrafted descriptors,0.01,0,122,0.01,0.32353,0.42747
+handcrafted descriptors,0.01,1,122,0.01,0.35953,0.4539
+handcrafted descriptors,0.01,2,122,0.1,0.3896,0.48807
+handcrafted descriptors,0.1,0,1103,0.01,0.54282,0.64539
+handcrafted descriptors,0.1,1,1103,0.01,0.55961,0.66447
+handcrafted descriptors,0.1,2,1103,0.01,0.55967,0.66886
+handcrafted descriptors,1.0,0,11021,0.01,0.65815,0.76144

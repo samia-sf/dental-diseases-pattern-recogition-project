@@ -1,0 +1,10 @@
+representation,fraction,n_labels,macro_f1,std,acc
+ImageNet ResNet18 (frozen),0.01,122.0,0.48529,0.02044,0.566
+ImageNet ResNet18 (frozen),0.1,1103.0,0.64259,0.0115,0.74245
+ImageNet ResNet18 (frozen),1.0,11021.0,0.70053,,0.80335
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.01,122.0,0.72178,0.01064,0.81599
+ImageNet ResNet18 + SimCLR fine-tuning (ours),0.1,1103.0,0.79404,0.00425,0.87973
+ImageNet ResNet18 + SimCLR fine-tuning (ours),1.0,11021.0,0.82425,,0.90419
+handcrafted descriptors,0.01,122.0,0.35755,0.03308,0.45648
+handcrafted descriptors,0.1,1103.0,0.55404,0.00971,0.65957
+handcrafted descriptors,1.0,11021.0,0.65815,,0.76144

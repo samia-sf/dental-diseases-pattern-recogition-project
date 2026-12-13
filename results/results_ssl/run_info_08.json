@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "init": "ImageNet (torchvision ResNet18_Weights.IMAGENET1K_V1)",
+  "ssl_epochs": 60,
+  "batch": 256,
+  "temperature": 0.2,
+  "lr_encoder": 0.0003,
+  "lr_head": 0.001,
+  "input_size": 128,
+  "ssl_pool": 31021,
+  "extra_patches": 20000,
+  "knn_monitor": [
+    [
+      0,
+      0.6800989576476208
+    ],
+    [
+      20,
+      0.8092515079305009
+    ],
+    [
+      40,
+      0.8334356351155889
+    ],
+    [
+      60,
+      0.8324675822606531
+    ]
+  ],
+  "fractions": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "label_subset_seeds": [
+    0,
+    1,
+    2
+  ],
+  "min_per_class": 5,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "uses_val_or_test_images_for_ssl": false,
+  "test_used": false,
+  "versions": {
+    "python": "3.13.16",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130"
+  }
+}
