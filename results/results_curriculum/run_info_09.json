@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "methods": [
+    "random",
+    "easy_to_hard",
+    "hard_to_easy",
+    "class_curriculum"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 15,
+  "batch": 128,
+  "lr": 0.0003,
+  "input_size": 112,
+  "start_frac": 0.3,
+  "pace": 0.6,
+  "difficulty": "1 - RF out-of-bag probability of the true class (train crops, handcrafted descriptors)",
+  "selection": "last epoch, no best-epoch selection on validation",
+  "test_used": false,
+  "versions": {
+    "python": "3.13.16",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130"
+  }
+}

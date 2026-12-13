@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "model": "rf",
+  "features": "descriptors",
+  "n_groups": 5,
+  "groups": {
+    "G0": [
+      "Bone Loss",
+      "Wire"
+    ],
+    "G1": [
+      "Crown",
+      "Filling"
+    ],
+    "G2": [
+      "Caries",
+      "Implant",
+      "Missing teeth",
+      "Periapical lesion",
+      "Root Canal Treatment",
+      "Root Piece",
+      "Impacted tooth",
+      "Post-core",
+      "Primary teeth"
+    ],
+    "G3": [
+      "Maxillary sinus"
+    ],
+    "G4": [
+      "Mandibular Canal"
+    ]
+  },
+  "manual_groups": false,
+  "test_used": false,
+  "grouping_source": "OOF confusion on train crops, 5 folds grouped by source image, average-linkage clustering",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1"
+  }
+}

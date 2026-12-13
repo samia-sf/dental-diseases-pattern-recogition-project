@@ -1,0 +1,7 @@
+model,acc,bal_acc,macro_f1,weighted_f1,fit_s
+majority class,0.0797,0.0667,0.0098,0.0118,
+flat rf,0.7872,0.7238,0.6957,0.7914,90.9
+hierarchy hard routing (rf),0.7413,0.7006,0.6497,0.7538,
+hierarchy soft routing (rf),0.7941,0.7159,0.6836,0.7984,
+"oracle router, experts only (rf)",0.8411,0.7402,0.7137,0.8447,
+"[02] SVM (all + geom, C=10)",0.8321,0.8031,0.747,0.8407,

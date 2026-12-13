@@ -1,0 +1,27 @@
+{
+  "G0": [
+    "Bone Loss",
+    "Wire"
+  ],
+  "G1": [
+    "Crown",
+    "Filling"
+  ],
+  "G2": [
+    "Caries",
+    "Implant",
+    "Missing teeth",
+    "Periapical lesion",
+    "Root Canal Treatment",
+    "Root Piece",
+    "Impacted tooth",
+    "Post-core",
+    "Primary teeth"
+  ],
+  "G3": [
+    "Maxillary sinus"
+  ],
+  "G4": [
+    "Mandibular Canal"
+  ]
+}

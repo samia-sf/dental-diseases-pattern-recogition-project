@@ -1,0 +1,5 @@
+method,macro_f1,std,acc,delta_vs_random
+random,0.87063,0.00228,0.92031,0.0
+easy_to_hard,0.84788,0.00161,0.91137,-0.02275
+hard_to_easy,0.87345,0.00581,0.91842,0.00282
+class_curriculum,0.85318,0.00536,0.91231,-0.01745
