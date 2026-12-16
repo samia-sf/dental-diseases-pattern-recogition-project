@@ -47,7 +47,8 @@ Rules followed everywhere: seed 42; **models are pre-trained and fine-tuned** (n
 Single runs (no confidence intervals), rare classes with about 30 validation instances, rectangular masks, two image resolutions (640x640 and 1615x840) mixed in the dataset, hyper-parameters chosen on the validation split, and the crop classifiers were trained on annotation crops whereas detections are noisier.
 
 ## Team
-*Fill in: who did what (data, models, evaluation, demo, report) and the Git history should show it.*
+SEFSAF Samia
+BAGHDALI Rihem
 
 ## References
 Ultralytics YOLO; Oquab et al., DINOv2 (2023); Chen et al., SimCLR (ICML 2020); Ronneberger et al., U-Net (2015); Bengio et al., Curriculum learning (ICML 2009); Hamamci et al., DENTEX (2023, arXiv:2305.19112).
